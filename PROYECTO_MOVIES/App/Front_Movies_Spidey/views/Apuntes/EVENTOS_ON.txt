@@ -1,0 +1,89 @@
+📌 1. Eventos de Mouse
+
+
+
+onClick → clic del mouse.
+
+onDoubleClick → doble clic.
+
+onMouseEnter → cuando el mouse entra a un elemento (hover).
+
+onMouseLeave → cuando el mouse sale de un elemento.
+
+onMouseDown → cuando presionas el botón del mouse.
+
+onMouseUp → cuando sueltas el botón del mouse.
+
+onMouseMove → cuando mueves el mouse sobre el elemento.
+
+
+
+📌 2. Eventos de Teclado
+
+
+
+onKeyDown → cuando se presiona una tecla.
+
+onKeyUp → cuando se suelta una tecla.
+
+onKeyPress → (⚠️ deprecado, mejor usar onKeyDown).
+
+
+
+📌 3. Eventos de Formulario
+
+
+
+onChange → cuando cambia el valor de un input, select o textarea.
+
+onInput → similar a onChange, pero se dispara en cada cambio inmediato.
+
+onSubmit → cuando se envía un formulario.
+
+onFocus → cuando un input recibe foco (ejemplo: haces clic en él).
+
+onBlur → cuando un input pierde el foco.
+
+onReset → cuando se resetea un formulario.
+
+
+
+📌 4. Eventos de Clipboard (Copiar/Pegar)
+
+
+
+onCopy → cuando copias (Ctrl+C).
+
+onCut → cuando cortas (Ctrl+X).
+
+onPaste → cuando pegas (Ctrl+V).
+
+
+
+📌 5. Eventos de Drag & Drop
+
+
+
+onDrag → cuando arrastras un elemento.
+
+onDragStart → inicio del arrastre.
+
+onDragEnd → fin del arrastre.
+
+onDragOver → cuando arrastras algo sobre un área válida.
+
+onDrop → cuando sueltas un elemento en un área.
+
+
+
+📌 6. Eventos de Ventana / Elementos
+
+
+
+onLoad → cuando un recurso (imagen, página) termina de cargar.
+
+onError → cuando ocurre un error al cargar algo.
+
+onScroll → cuando se hace scroll.
+
+onResize → cuando la ventana cambia de tamaño.

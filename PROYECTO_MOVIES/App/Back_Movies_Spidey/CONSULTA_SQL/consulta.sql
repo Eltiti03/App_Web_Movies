@@ -1,0 +1,26 @@
+USE SPIDERMAN_DB;
+
+
+/*CREATE TABLE MOVIE(
+
+	IMDB_ID			VARCHAR(50) PRIMARY KEY,
+	TITLE				VARCHAR(100),
+	YEARS				INT,
+	RANKING			float,
+	ACTORS			VARCHAR(1000)
+	
+);*/
+
+SELECT * FROM movie;
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,84 @@
+- CREAR COMPONENTES:
+
+
+
+function Card() {
+  return <h1>Hola mundo</h1>;
+}
+
+
+
+- PROPS:
+
+
+
+interface Props {
+  user: string;
+}
+
+function Welcome({ user }: Props) {
+  return <h1>Hola {user}</h1>;
+}
+
+// Uso
+<Welcome user="Julian" />
+
+
+
+- MANEJADORES DE ESTADOS:
+
+
+
+const [count, setCount] = useState(0);
+
+return (
+  <button onClick={() => setCount(count + 1)}>
+    Has hecho clic {count} veces
+  </button>
+);
+
+
+  const [isActive, setIsActive] = useState(false);
+  const x = useCallback(() => {
+    return <button>Hola mundo: {isActive}</button>;
+  }, [isActive]);
+
+
+
+- EVENTOS:
+
+
+
+const [user, setUser] = useState("");
+const [password, setPassword] = useState("");
+
+/* Función que maneja el evento */
+
+const handleSubmit = (e: React.FormEvent) => {
+  e.preventDefault(); // evita que la página recargue
+  alert(`Usuario: ${user}, Contraseña: ${password}`);
+};
+
+return (
+  <form onSubmit={handleSubmit}>
+    <input type="text" onChange={(e) => setUser(e.target.value)} />
+    <input type="password" onChange={(e) => setPassword(e.target.value)} />
+    <button type="submit">Entrar</button>
+  </form>
+);
+
+
+
+- LISTAS JSX:
+
+
+
+const items = ["React", "Vue", "Angular"];
+
+return (
+  <ul>
+    {items.map((tech, i) => (
+      <li key={i}>{tech}</li>
+    ))}
+  </ul>
+);

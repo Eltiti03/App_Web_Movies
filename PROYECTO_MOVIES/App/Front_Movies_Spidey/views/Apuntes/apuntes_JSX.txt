@@ -1,0 +1,29 @@
+| **Etiqueta**    | **Uso**               | **Atributos principales**                              | **Ejemplo JSX**                                                                                      |
+| --------------- | --------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
+| `<div>`         | Contenedor de bloque  | `className`, `id`, `style`                             | `<div className="box" style={{ color: "red" }}>Hola</div>`                                           |
+| `<h1> - <h6>`   | Encabezados (títulos) | Ninguno relevante                                      | `<h1>Título</h1>`                                                                                    |
+| `<p>`           | Párrafo de texto      | Ninguno relevante                                      | `<p>Texto de ejemplo</p>`                                                                            |
+| `<input>`       | Campo de entrada      | `type`, `value`, `placeholder`, `onChange`, `required` | `<input type="text" placeholder="Usuario" value={user} onChange={(e) => setUser(e.target.value)} />` |
+| `<button>`      | Botón de acción       | `type`, `onClick`, `disabled`                          | `<button type="submit" onClick={handleClick}>Entrar</button>`                                        |
+| `<form>`        | Formulario            | `onSubmit`                                             | `<form onSubmit={handleSubmit}>...</form>`                                                           |
+| `<ul>` + `<li>` | Lista de elementos    | Ninguno relevante                                      | `<ul><li>Item 1</li><li>Item 2</li></ul>`                                                            |
+| `<img>`         | Imagen                | `src`, `alt`, `width`, `height`                        | `<img src="/logo.png" alt="Logo" width="100" />`                                                     |
+| `<a>`           | Enlace                | `href`, `target`, `rel`                                | `<a href="https://react.dev" target="_blank">Ir a React</a>`                                         |
+| `<span>`        | Texto en línea        | `className`, `style`                                   | `<p>Hola <span style={{ color: "blue" }}>mundo</span></p>`                                           |
+| `<label>`       | Etiqueta para inputs  | `htmlFor` (en lugar de `for`)                          | `<label htmlFor="user">Usuario</label>`                                                              |
+
+
+CSS:
+
+- flex reglas basicas
+
+  display: flex;            /* activa Flexbox */
+  flex-direction: column;   /* hijos en columna (como Column en Flutter) */
+  align-items: center;      /* centra horizontal */
+  justify-content: center;  /* centra vertical */
+  min-height: 100vh;        /* ocupa toda la pantalla */
+  gap: 1rem;                /* espacio entre hijos */
+
+
+
+
